@@ -1,4 +1,4 @@
-# XOR ![static](https://github.com/uperl/XOR/workflows/static/badge.svg) ![linux](https://github.com/uperl/XOR/workflows/linux/badge.svg)
+# XOR ![static](https://github.com/uperl/XOR/workflows/static/badge.svg)
 
 Website builder for alienfile.org and others
 

@@ -1,0 +1,15 @@
+schema = 1
+
+[build]
+type = "dist-zilla"
+perl = "5.44"
+
+[test]
+# Text::Markdown's Makefile.PL finds its bundled copy of this only with "." in
+# @INC, so install it first.
+cpan = ["inc::Module::Install"]
+
+[matrix]
+# Plack::App::GitHubPages::Faux requires 5.36.
+# Exact releases where the newest one of the series has no image yet.
+perl = ["5.36", "5.38.2", "5.40", "5.42", "5.44"]
